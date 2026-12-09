@@ -4,7 +4,7 @@
   weight = 10
 
 [[main]]
-  name = "故障排查經驗"
+  name = "經驗"
   pageRef = "troubleshooting"
   weight = 15
 
