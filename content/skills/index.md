@@ -28,7 +28,3 @@ SAN、NAS、CCTV、NVR、VMS 、ISCSI、RAID、Hot Spare基礎架構規劃
 ## 品牌
 
 Fortinet、Paloalto、HPE、Lenovo、HPE Aruba、Synology、ShareTech、ASUS、HP、MSI
-
-## LOG分析:
-
-FortiGate Log & Report、Palo Alto Monitor、FortiAnalyzer、Wireshark、MobaXterm
