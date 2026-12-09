@@ -1,5 +1,5 @@
 ---
-title: "生技企業 IPO 前期地雲混合基礎架構規劃"
+title: "IPO 前期地雲混合架構"
 description: "以 IPO 內稽內控需求為起點，整合 Fortinet 網路安全、Microsoft 365 身分與端點管理，以及 Synology 備份架構。"
 summary: "面向 IPO 的第一階段 IT 基礎建設規劃，涵蓋網路分層、零信任身分、端點合規與企業資料備援。"
 weight: 0
