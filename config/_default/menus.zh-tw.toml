@@ -4,11 +4,6 @@
   weight = 10
 
 [[main]]
-  name = "經驗"
-  pageRef = "troubleshooting"
-  weight = 15
-
-[[main]]
   name = "技術"
   pageRef = "skills"
   weight = 20
