@@ -1,5 +1,5 @@
 ---
-title: "企業次世代防火牆汰換與威脅可視化規劃"
+title: "防火牆汰換與威脅可視化規劃"
 description: "以 672.30 Mbps 峰值流量與既有日誌判讀限制為起點，評估 ShareTech NU-860H 汰換為 Palo Alto PA-520。"
 summary: "從流量基線、L4／L7 防護差異到 App-ID、威脅地圖與裝置識別，完成次世代防火牆汰換方案。"
 weight: -2
