@@ -1,5 +1,5 @@
 ---
-title: "防火牆汰換與威脅可視化規劃"
+title: "Paloalto防火牆汰換"
 description: "從流量基線與日誌判讀需求出發，記錄 Palo Alto PA-520 汰換規劃、正式上架、現場排障與維運交接。"
 summary: "從流量基線、L4／L7 防護差異到 App-ID、威脅地圖與裝置識別，到 Palo Alto PA-520 正式上架，記錄雙 WAN、應用政策、郵件與跨點 VPN 的排障過程。"
 weight: -2
