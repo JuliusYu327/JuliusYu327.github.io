@@ -1,5 +1,5 @@
 ---
-title: "企業防火牆汰換與多據點 VPN 復原"
+title: "防火牆汰換、多據點 VPN 復原"
 description: "FortiGate 60F 汰換為 71G，重建政策、SD-WAN、IPsec VPN 與 AD/FSSO，並完成兩次切換與回復。"
 summary: "FortiGate 60F 汰換為 71G，重建政策、SD-WAN、IPsec VPN 與 AD/FSSO，完成兩次切換與回復。"
 weight: 3
