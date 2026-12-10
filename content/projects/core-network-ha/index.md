@@ -1,5 +1,5 @@
 ---
-title: "企業核心HA建置"
+title: "Fortigate防火牆做HA建置"
 description: "雙 FortiGate HA、雙 FortiSwitch MCLAG 與全網備援；完整記錄第一次上架失敗的原因與修正過程。"
 summary: "雙 FortiGate HA、雙 FortiSwitch MCLAG、全網備援，以及第一次上架失敗原因的完整處理紀錄。"
 weight: 1
