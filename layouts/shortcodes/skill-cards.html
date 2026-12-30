@@ -1,0 +1,11 @@
+<div class="skills-overview not-prose">
+  <p class="skills-overview__intro">整理我在企業網路、資安與 IT 基礎架構的實務經驗。</p>
+  <div class="skills-overview__grid">
+    {{ range .Page.Params.skillCards }}
+      <section class="skills-overview__card">
+        <h2>{{ .title }}</h2>
+        <p>{{ .text }}</p>
+      </section>
+    {{ end }}
+  </div>
+</div>
