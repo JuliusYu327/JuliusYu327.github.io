@@ -4,13 +4,13 @@
   weight = 10
 
 [[main]]
-  name = "技術"
-  pageRef = "skills"
+  name = "紀錄"
+  pageRef = "records"
   weight = 20
 
 [[main]]
-  name = "紀錄"
-  pageRef = "records"
+  name = "技術"
+  pageRef = "skills"
   weight = 30
 
 [[main]]
